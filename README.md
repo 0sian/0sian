@@ -23,17 +23,13 @@ All four are Kotlin and Jetpack Compose on Android. Spine is built on [Readium](
 
 ### Toolbox
 
-```text
-+------------+  +------------+  +------------+  +------------+
-|     K>     |  |   <UI/>    |  |   [o_o]    |  |    >>>     |
-|   Kotlin   |  |  Compose   |  |  Android   |  |   Python   |
-+------------+  +------------+  +------------+  +------------+
+<div align="center">
 
-+------------+  +------------+  +------------+  +------------+
-|    </>     |  |    { }     |  |     =>     |  |    [#]     |
-|    HTML    |  |    CSS     |  | JavaScript |  |   Figma    |
-+------------+  +------------+  +------------+  +------------+
-```
+<img src="toolbox.svg" alt="A terminal window listing my tools as pixel-art ASCII icons: Kotlin, Jetpack Compose, Android, Python, HTML, CSS, JavaScript and Figma" />
+
+</div>
+
+<sub>Icons are [Simple Icons](https://simpleicons.org) (CC0), turned into 20x20 bitmaps by [github-readme-insight-terminal-ascii](https://github.com/seuthootDev/github-readme-insight-terminal-ascii) (MIT). The terminal window is my own drawing, saved as a static file in this repo, so nothing loads from another server.</sub>
 
 ### Find me
 
