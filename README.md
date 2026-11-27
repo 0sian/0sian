@@ -23,14 +23,17 @@ All four are Kotlin and Jetpack Compose on Android. Spine is built on [Readium](
 
 ### Toolbox
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
+```text
++------------+  +------------+  +------------+  +------------+
+|     K>     |  |   <UI/>    |  |   [o_o]    |  |    >>>     |
+|   Kotlin   |  |  Compose   |  |  Android   |  |   Python   |
++------------+  +------------+  +------------+  +------------+
+
++------------+  +------------+  +------------+  +------------+
+|    </>     |  |    { }     |  |     =>     |  |    [#]     |
+|    HTML    |  |    CSS     |  | JavaScript |  |   Figma    |
++------------+  +------------+  +------------+  +------------+
+```
 
 ### Find me
 
