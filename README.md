@@ -6,7 +6,7 @@
 
 ### Hey, I'm Osian 👋
 
-I'm an aspiring web and UX designer who likes thoughtful digital experiences, and I build practical things when the apps I use aren't good enough. Based in Bangor.
+I'm a web and UX designer who likes thoughtful digital experiences, and I build practical things when the apps I use aren't good enough. Based in Bangor.
 
 ### What I'm building
 
