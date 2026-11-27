@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="Osian Jones: web & UX design, building practical apps" />
+<img src="banner-v2.png" alt="Osian Jones: web & UX design, building practical apps" />
 
 </div>
 
