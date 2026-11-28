@@ -22,17 +22,19 @@ When the apps I use are clunky or boring, I design a better one.
 
 Spine, Voxa, Sentri and Design Desk are open source under the MIT licence. Roam is still private while I tidy it up.
 
+Built with: the phone apps are Android (Kotlin and Jetpack Compose), Spine on [Readium](https://readium.org/kotlin-toolkit) and Voxa on [Media3](https://developer.android.com/media/media3). Sentri's PC side is a Python daemon, Roam has firmware for an ESP32 that reads the car's bus, and Design Desk is a desktop app in Rust ([Tauri](https://tauri.app)), React and SQLite.
+
 ### How I work
 
 I'm a designer, not a developer. For each app I decide what it looks like, how it behaves and what it leaves out, then direct [Claude](https://claude.com) to build it in code. The design decisions are mine and the code is Claude's.
 
 ### Toolbox
 
-Figma and Claude are how I work. The rest is what my apps are built with: the phone apps are Android in Kotlin and Jetpack Compose (Spine on [Readium](https://readium.org/kotlin-toolkit), Voxa on [Media3](https://developer.android.com/media/media3)), Sentri's PC side is a Python daemon, Roam has firmware for an ESP32 that reads the car's bus, and Design Desk is a desktop app in Rust ([Tauri](https://tauri.app)), React and SQLite.
+Figma for design, Claude for building, HTML for the web.
 
 <div align="center">
 
-<img src="toolbox.svg" alt="A terminal window listing my tools as pixel-art ASCII icons: Figma, Claude, HTML, CSS, JavaScript, Kotlin, Jetpack Compose, Android, Python, Rust, Tauri, React, TypeScript and SQLite" />
+<img src="toolbox.svg" alt="A terminal window listing my tools as pixel-art ASCII icons: Figma, Claude and HTML" />
 
 </div>
 
