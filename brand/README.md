@@ -4,7 +4,7 @@ The small system behind this profile, so the banner, avatar, icons and [osianj.c
 
 | Token | Value | Use |
 | --- | --- | --- |
-| Ink | `#0B0D14` | Backgrounds. A blue-tinted near-black, never pure black. |
+| Ink | `#0E0F0A` | Backgrounds. A warm olive-black, never pure black. |
 | Paper | `#F2EEE3` | Text and the monogram. A warm cream, never pure white. |
 | Accent | `#00BB77` | Emerald. The one accent. On dark backgrounds, or as a fill with ink text. Never as text on cream (about 2:1). |
 | Muted | `#9A9994` | Secondary text on ink. |
